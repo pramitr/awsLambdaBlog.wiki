@@ -10,4 +10,4 @@ Other than that, AWS is the bread and butter of this platform so you have to kno
 1. [DynamoDB](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/WorkingWithDynamo.html)
 1. [API Gateway](http://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-custom-domains.html)
 
-You can always ask me questions over [email](email:pramit@pramitroy.com) for any specific problem and I can reply back by my earliest convenience.
+You can always ask me questions over [email](mailto:pramit@pramitroy.com) for any specific problem and I can reply back by my earliest convenience.
